@@ -1,0 +1,40 @@
+name: Wookie-Editor - feature or improvement
+description: Suggest a new feature or an improvement for Wookie-Editor
+title: "[Wookie-Editor] "
+labels: ["enhancement", "project:wookie-editor"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This suggestion is for **Wookie-Editor**. Suggestions here are **public**, so please do not include passwords,
+        personal data or private text. For a private question, use the contact form on almostcyb.org instead.
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like to see?
+      description: Describe the feature or improvement in a few sentences.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why would it help?
+      description: What problem does it solve, or what would it make easier?
+    validations:
+      required: false
+  - type: input
+    id: device
+    attributes:
+      label: Device and system (optional)
+      placeholder: "e.g. iPad Air, iPadOS 18.5 or Chromebook, ChromeOS 140"
+    validations:
+      required: false
+  - type: textarea
+    id: sample
+    attributes:
+      label: Markdown sample, screenshots or mock-ups (optional)
+      description: |
+        Paste a short piece of Markdown, or drag and drop images into this box. This suggestion is public: do not
+        paste private text or attach private documents, and hide anything private first.
+    validations:
+      required: false
