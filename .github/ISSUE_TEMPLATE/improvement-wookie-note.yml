@@ -1,0 +1,41 @@
+name: Wookie-Note - feature or improvement
+description: Suggest a new feature or an improvement for Wookie-Note
+title: "[Wookie-Note] "
+labels: ["enhancement", "project:wookie-note"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This suggestion is for **Wookie-Note**. **This suggestion is public.** Please do not attach recordings, transcripts or
+        other private content. For anything private use the contact form on almostcyb.org/support/wookie-note instead.
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like to see?
+      description: Describe the feature or improvement in a few sentences.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why would it help?
+      description: What problem does it solve, or what would it make easier?
+    validations:
+      required: false
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform (optional)
+      options:
+        - iPhone
+        - Android
+        - Both
+    validations:
+      required: false
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots or mock-ups (optional)
+      description: Drag and drop images into this box, or paste them. Hide anything private first.
+    validations:
+      required: false
